@@ -1,6 +1,6 @@
 Below is a list of all the functional blocks added by technolith. Click the link to find out more.
 
-[Communicator](url)
+[Communicator](https://github.com/DGiraffe-Gaming/Technolith/wiki/Communicator)
 
 [Slave](url)
 
