@@ -1,3 +1,5 @@
+![alt](https://media.forgecdn.net/attachments/1174/58/technolith_logo.png)
+
 **General Summarization-**
 Technolith is a redstone technology mod that offers a large number of useful blocks, items
 and functions to help players of all levels of redstone knowledge enjoy the automation aspects
