@@ -14,7 +14,7 @@ Below are some suggested Pages for you to find out about a few of the features T
 
 [In Game Help Menu](https://github.com/DGiraffe-Gaming/Technolith/wiki/In-Game-Help-Menu)
 
-[Wireless Redstone](url)
+[Wireless Redstone](https://github.com/DGiraffe-Gaming/Technolith/wiki/Communicator)
 
 [Item Management](url)
 
