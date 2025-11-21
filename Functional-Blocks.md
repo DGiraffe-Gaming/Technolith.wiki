@@ -1,4 +1,4 @@
-Below is a list of all the blocks added by technolith. Click the link to find out more.
+Below is a list of all the Functional blocks added by technolith. Click the link to find out more.
 
 [Communicator](url)
 
