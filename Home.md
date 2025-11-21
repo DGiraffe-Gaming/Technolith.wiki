@@ -12,7 +12,7 @@ Downloads can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-m
 
 Below are some suggested Pages for you to find out about a few of the features Technolith provides to it's players.
 
-[In Game Help Menu](url)
+[In Game Help Menu](https://github.com/DGiraffe-Gaming/Technolith/wiki/In-Game-Help-Menu)
 
 [Wireless Redstone](url)
 
