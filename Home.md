@@ -16,6 +16,6 @@ Below are some suggested Pages for you to find out about a few of the features T
 
 [Wireless Redstone](https://github.com/DGiraffe-Gaming/Technolith/wiki/Communicator)
 
-[Item Management](url)
+[Item Management](https://github.com/DGiraffe-Gaming/Technolith/wiki/Item-Management)
 
 [Player Mimicking](url)
