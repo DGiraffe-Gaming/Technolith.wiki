@@ -10,7 +10,7 @@ Communicators can emmit to many blocks, here is a list of them
 
 [Slave](https://github.com/DGiraffe-Gaming/Technolith/wiki/Slave)
 
-[text](url)
+[Redstone Link](https://github.com/DGiraffe-Gaming/Technolith/wiki/Redstone-Link)
 
 [text](url)
 
