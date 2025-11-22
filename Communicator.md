@@ -8,7 +8,7 @@ The communicator is the emission block for Technoliths 6 frequencies. When power
 
 Communicators can emmit to many blocks, here is a list of them
 
-[text](url)
+[Slave](https://github.com/DGiraffe-Gaming/Technolith/wiki/Slave)
 
 [text](url)
 
